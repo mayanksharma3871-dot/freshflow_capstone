@@ -1,0 +1,2995 @@
+{
+  "data_profile": {
+    "file_path": "C:\\Users\\mks38\\.gemini\\antigravity\\scratch\\freshflow_numpy_assignment\\freshflow_sales.csv",
+    "shape": [
+      5000,
+      12
+    ],
+    "ndim": 2,
+    "size": 60000,
+    "dtype": "float64",
+    "itemsize_bytes": 8,
+    "nbytes": 480000,
+    "single_row_test_shape": [
+      1,
+      12
+    ],
+    "loadtxt_clean_demo_shape": [
+      3,
+      3
+    ],
+    "nan_counts": {
+      "transaction_id": 0,
+      "day_index": 0,
+      "outlet_id": 0,
+      "product_code": 0,
+      "category_code": 0,
+      "quantity": 0,
+      "unit_price": 4,
+      "unit_cost": 4,
+      "discount_rate": 0,
+      "stock_before_units": 0,
+      "payment_code": 0,
+      "customer_rating": 20
+    },
+    "inf_counts": {
+      "transaction_id": 0,
+      "day_index": 0,
+      "outlet_id": 0,
+      "product_code": 0,
+      "category_code": 0,
+      "quantity": 0,
+      "unit_price": 0,
+      "unit_cost": 0,
+      "discount_rate": 0,
+      "stock_before_units": 0,
+      "payment_code": 0,
+      "customer_rating": 0
+    },
+    "col_ranges": {
+      "transaction_id": {
+        "min": 100001.0,
+        "max": 105000.0,
+        "finite_count": 5000
+      },
+      "day_index": {
+        "min": 1.0,
+        "max": 30.0,
+        "finite_count": 5000
+      },
+      "outlet_id": {
+        "min": 0.0,
+        "max": 9.0,
+        "finite_count": 5000
+      },
+      "product_code": {
+        "min": 1.0,
+        "max": 8.0,
+        "finite_count": 5000
+      },
+      "category_code": {
+        "min": 1.0,
+        "max": 4.0,
+        "finite_count": 5000
+      },
+      "quantity": {
+        "min": -3.0,
+        "max": 8.0,
+        "finite_count": 5000
+      },
+      "unit_price": {
+        "min": -79.48,
+        "max": 224.77,
+        "finite_count": 4996
+      },
+      "unit_cost": {
+        "min": -24.32,
+        "max": 112.74,
+        "finite_count": 4996
+      },
+      "discount_rate": {
+        "min": 0.0,
+        "max": 1.19,
+        "finite_count": 5000
+      },
+      "stock_before_units": {
+        "min": 0.0,
+        "max": 120.0,
+        "finite_count": 5000
+      },
+      "payment_code": {
+        "min": 1.0,
+        "max": 4.0,
+        "finite_count": 5000
+      },
+      "customer_rating": {
+        "min": 0.0,
+        "max": 7.0,
+        "finite_count": 4980
+      }
+    },
+    "creation_demo": {
+      "day_grid_len": 30,
+      "discount_grid": [
+        0.0,
+        0.05,
+        0.1,
+        0.15000000000000002,
+        0.2,
+        0.25
+      ],
+      "zeros_sum": 0.0,
+      "ones_sum": 3.0,
+      "full_val": -1,
+      "eye_trace": 3.0,
+      "cast_dtype": "int32",
+      "asarray_dtype": "int64"
+    }
+  },
+  "audit_summary": {
+    "rule_counts": {
+      "missing_unit_price": 4,
+      "missing_unit_cost": 4,
+      "missing_customer_rating": 20,
+      "duplicate_transaction_id_rows": 10,
+      "zero_or_negative_quantity": 4,
+      "negative_or_zero_unit_price": 2,
+      "negative_unit_cost": 2,
+      "discount_rate_above_1_or_below_0": 2,
+      "invalid_customer_rating": 3,
+      "inconsistent_product_category": 4,
+      "unknown_outlet_code": 2,
+      "unusually_high_valid_price": 3,
+      "unusually_high_valid_discount": 5,
+      "zero_stock_before_transaction": 5,
+      "quantity_exceeds_stock_before": 5,
+      "unique_duplicate_id_collisions": 5,
+      "total_rule_violations_sum": 75,
+      "unique_rows_with_any_flag": 70,
+      "excluded_hard_invalid_financial": 34,
+      "retained_valid_financial": 4966,
+      "retained_valid_rating_within_financial": 4943
+    },
+    "duplicate_collisions": [
+      {
+        "transaction_id": 101571,
+        "row_indices_0based": [
+          1570,
+          4132
+        ],
+        "differing_columns": [
+          "day_index",
+          "outlet_id",
+          "quantity",
+          "unit_price",
+          "unit_cost",
+          "stock_before_units",
+          "payment_code",
+          "customer_rating"
+        ],
+        "row_a": {
+          "transaction_id": 101571.0,
+          "day_index": 1.0,
+          "outlet_id": 3.0,
+          "product_code": 4.0,
+          "category_code": 1.0,
+          "quantity": 3.0,
+          "unit_price": 77.97,
+          "unit_cost": 31.62,
+          "discount_rate": 0.15,
+          "stock_before_units": 97.0,
+          "payment_code": 2.0,
+          "customer_rating": 5.0
+        },
+        "row_b": {
+          "transaction_id": 101571.0,
+          "day_index": 29.0,
+          "outlet_id": 1.0,
+          "product_code": 4.0,
+          "category_code": 1.0,
+          "quantity": 6.0,
+          "unit_price": 81.8,
+          "unit_cost": 33.1,
+          "discount_rate": 0.15,
+          "stock_before_units": 104.0,
+          "payment_code": 3.0,
+          "customer_rating": 4.0
+        }
+      },
+      {
+        "transaction_id": 103849,
+        "row_indices_0based": [
+          1839,
+          3848
+        ],
+        "differing_columns": [
+          "day_index",
+          "outlet_id",
+          "product_code",
+          "category_code",
+          "quantity",
+          "unit_price",
+          "unit_cost",
+          "stock_before_units",
+          "customer_rating"
+        ],
+        "row_a": {
+          "transaction_id": 103849.0,
+          "day_index": 19.0,
+          "outlet_id": 1.0,
+          "product_code": 2.0,
+          "category_code": 1.0,
+          "quantity": 4.0,
+          "unit_price": 118.55,
+          "unit_cost": 51.21,
+          "discount_rate": 0.1,
+          "stock_before_units": 48.0,
+          "payment_code": 3.0,
+          "customer_rating": 3.0
+        },
+        "row_b": {
+          "transaction_id": 103849.0,
+          "day_index": 13.0,
+          "outlet_id": 2.0,
+          "product_code": 5.0,
+          "category_code": 2.0,
+          "quantity": 5.0,
+          "unit_price": 143.56,
+          "unit_cost": 69.5,
+          "discount_rate": 0.1,
+          "stock_before_units": 35.0,
+          "payment_code": 3.0,
+          "customer_rating": 4.0
+        }
+      },
+      {
+        "transaction_id": 104041,
+        "row_indices_0based": [
+          2826,
+          4040
+        ],
+        "differing_columns": [
+          "day_index",
+          "product_code",
+          "quantity",
+          "unit_price",
+          "unit_cost",
+          "discount_rate",
+          "stock_before_units",
+          "payment_code",
+          "customer_rating"
+        ],
+        "row_a": {
+          "transaction_id": 104041.0,
+          "day_index": 9.0,
+          "outlet_id": 2.0,
+          "product_code": 4.0,
+          "category_code": 1.0,
+          "quantity": 3.0,
+          "unit_price": 88.64,
+          "unit_cost": 36.11,
+          "discount_rate": 0.05,
+          "stock_before_units": 107.0,
+          "payment_code": 3.0,
+          "customer_rating": 4.0
+        },
+        "row_b": {
+          "transaction_id": 104041.0,
+          "day_index": 15.0,
+          "outlet_id": 2.0,
+          "product_code": 1.0,
+          "category_code": 1.0,
+          "quantity": 5.0,
+          "unit_price": 86.18,
+          "unit_cost": 35.45,
+          "discount_rate": 0.2,
+          "stock_before_units": 30.0,
+          "payment_code": 2.0,
+          "customer_rating": 3.0
+        }
+      },
+      {
+        "transaction_id": 104593,
+        "row_indices_0based": [
+          4592,
+          4674
+        ],
+        "differing_columns": [
+          "day_index",
+          "product_code",
+          "quantity",
+          "unit_price",
+          "unit_cost",
+          "discount_rate",
+          "stock_before_units",
+          "payment_code",
+          "customer_rating"
+        ],
+        "row_a": {
+          "transaction_id": 104593.0,
+          "day_index": 27.0,
+          "outlet_id": 2.0,
+          "product_code": 4.0,
+          "category_code": 1.0,
+          "quantity": 1.0,
+          "unit_price": 86.18,
+          "unit_cost": 35.42,
+          "discount_rate": 0.2,
+          "stock_before_units": 21.0,
+          "payment_code": 2.0,
+          "customer_rating": 3.0
+        },
+        "row_b": {
+          "transaction_id": 104593.0,
+          "day_index": 28.0,
+          "outlet_id": 2.0,
+          "product_code": 3.0,
+          "category_code": 1.0,
+          "quantity": 4.0,
+          "unit_price": 118.55,
+          "unit_cost": 51.29,
+          "discount_rate": 0.05,
+          "stock_before_units": 99.0,
+          "payment_code": 3.0,
+          "customer_rating": 5.0
+        }
+      },
+      {
+        "transaction_id": 104838,
+        "row_indices_0based": [
+          4837,
+          4940
+        ],
+        "differing_columns": [
+          "day_index",
+          "outlet_id",
+          "product_code",
+          "quantity",
+          "unit_price",
+          "unit_cost",
+          "discount_rate",
+          "stock_before_units",
+          "customer_rating"
+        ],
+        "row_a": {
+          "transaction_id": 104838.0,
+          "day_index": 14.0,
+          "outlet_id": 1.0,
+          "product_code": 2.0,
+          "category_code": 1.0,
+          "quantity": 5.0,
+          "unit_price": 115.34,
+          "unit_cost": 50.77,
+          "discount_rate": 0.15,
+          "stock_before_units": 48.0,
+          "payment_code": 3.0,
+          "customer_rating": 4.0
+        },
+        "row_b": {
+          "transaction_id": 104838.0,
+          "day_index": 10.0,
+          "outlet_id": 2.0,
+          "product_code": 1.0,
+          "category_code": 1.0,
+          "quantity": 6.0,
+          "unit_price": 91.46,
+          "unit_cost": 38.26,
+          "discount_rate": 0.1,
+          "stock_before_units": 27.0,
+          "payment_code": 3.0,
+          "customer_rating": 3.0
+        }
+      }
+    ]
+  },
+  "overall_kpis": {
+    "valid_transactions": 4966,
+    "total_units_sold": 22392,
+    "total_gross_sales_inr": 2407097.18,
+    "total_discount_amount_inr": 253143.98,
+    "total_net_revenue_inr": 2153953.2,
+    "total_cogs_inr": 1059456.97,
+    "total_gross_profit_inr": 1094496.23,
+    "aggregate_gross_margin_pct": 50.8134,
+    "unweighted_mean_tx_margin_pct": 52.1679,
+    "weighted_discount_pct": 10.5166,
+    "unweighted_mean_discount_pct": 10.5413,
+    "average_transaction_value_inr": 433.74,
+    "median_transaction_value_inr": 382.19,
+    "weighted_avg_selling_price_inr": 96.19,
+    "unweighted_mean_asp_inr": 95.91,
+    "mean_customer_rating": 3.8433,
+    "valid_rating_count_all_rows": 4977,
+    "mean_customer_rating_valid_fin": 3.8442,
+    "valid_rating_count_valid_fin": 4943
+  },
+  "distributions": {
+    "net_revenue": {
+      "count": 4966,
+      "sum": 2153953.204,
+      "mean": 433.7400732984293,
+      "median": 382.1895,
+      "min": 35.910000000000004,
+      "max": 1599.192,
+      "ptp_range": 1563.282,
+      "var_pop": 81455.7533694963,
+      "std_pop": 285.40454335818885,
+      "var_sample": 81472.15936211856,
+      "std_sample": 285.4332835569786,
+      "q10": 106.55325,
+      "q25": 209.92025,
+      "q50": 382.1895,
+      "q75": 597.0795,
+      "q90": 834.142,
+      "iqr": 387.15925000000004,
+      "skew_direction": "right-skewed (mean > median)"
+    },
+    "gross_profit": {
+      "count": 4966,
+      "sum": 1094496.2340000002,
+      "mean": 220.3979528795812,
+      "median": 202.346,
+      "min": -21.83039999999994,
+      "max": 889.7040000000001,
+      "ptp_range": 911.5344,
+      "var_pop": 18925.731600031868,
+      "std_pop": 137.5708239418223,
+      "var_sample": 18929.543429155743,
+      "std_sample": 137.58467730512632,
+      "q10": 56.31575000000001,
+      "q25": 110.230875,
+      "q50": 202.346,
+      "q75": 304.7093749999999,
+      "q90": 410.72725,
+      "iqr": 194.4784999999999,
+      "skew_direction": "right-skewed (mean > median)"
+    },
+    "quantity": {
+      "count": 4966,
+      "sum": 22392.0,
+      "mean": 4.509061619009263,
+      "median": 5.0,
+      "min": 1.0,
+      "max": 8.0,
+      "ptp_range": 7.0,
+      "var_pop": 5.284150669984813,
+      "std_pop": 2.2987280548130986,
+      "var_sample": 5.285214950079473,
+      "std_sample": 2.298959536416305,
+      "q10": 1.0,
+      "q25": 2.0,
+      "q50": 5.0,
+      "q75": 7.0,
+      "q90": 8.0,
+      "iqr": 5.0,
+      "skew_direction": "left-skewed (mean < median)"
+    },
+    "discount_rate": {
+      "count": 4966,
+      "sum": 523.48,
+      "mean": 0.10541280708819976,
+      "median": 0.1,
+      "min": 0.0,
+      "max": 0.59,
+      "ptp_range": 0.59,
+      "var_pop": 0.005344724878266047,
+      "std_pop": 0.07310762530862322,
+      "var_sample": 0.005345801358604066,
+      "std_sample": 0.07311498723657187,
+      "q10": 0.0,
+      "q25": 0.05,
+      "q50": 0.1,
+      "q75": 0.15,
+      "q90": 0.2,
+      "iqr": 0.09999999999999999,
+      "skew_direction": "right-skewed (mean > median)"
+    },
+    "gross_margin_pct_tx": {
+      "count": 4966,
+      "sum": 259065.58501224263,
+      "mean": 52.167858439839435,
+      "median": 52.47816861825628,
+      "min": -18.75534724547111,
+      "max": 84.91383043214688,
+      "ptp_range": 103.669177677618,
+      "var_pop": 44.10761236435976,
+      "std_pop": 6.641356214235143,
+      "var_sample": 44.116496072791655,
+      "std_sample": 6.6420249979047545,
+      "q10": 43.59422760023877,
+      "q25": 47.9447133320878,
+      "q50": 52.47816861825628,
+      "q75": 56.78787902576014,
+      "q90": 60.40122823839535,
+      "iqr": 8.84316569367234,
+      "skew_direction": "left-skewed (mean < median)"
+    },
+    "customer_rating": {
+      "count": 4943,
+      "sum": 19002.0,
+      "mean": 3.844224155371232,
+      "median": 4.0,
+      "min": 1.0,
+      "max": 5.0,
+      "ptp_range": 4.0,
+      "var_pop": 1.130902811983785,
+      "std_pop": 1.0634391435262223,
+      "var_sample": 1.1311316470327497,
+      "std_sample": 1.063546730065374,
+      "q10": 2.0,
+      "q25": 3.0,
+      "q50": 4.0,
+      "q75": 5.0,
+      "q90": 5.0,
+      "iqr": 2.0,
+      "skew_direction": "left-skewed (mean < median)"
+    },
+    "log1p_net_revenue_std": 0.7560543689407387,
+    "net_revenue_histogram": {
+      "counts": [
+        1427,
+        1364,
+        1054,
+        580,
+        318,
+        134,
+        75,
+        14
+      ],
+      "bin_edges": [
+        35.91,
+        231.32,
+        426.73,
+        622.14,
+        817.55,
+        1012.96,
+        1208.37,
+        1403.78,
+        1599.19
+      ]
+    }
+  },
+  "group_comparisons": {
+    "outlets": [
+      {
+        "code": 1,
+        "name": "Outlet A",
+        "transactions": 1860,
+        "units_sold": 8280,
+        "gross_sales_inr": 884588.23,
+        "discount_amount_inr": 92559.62,
+        "net_revenue_inr": 792028.61,
+        "cogs_inr": 388572.6,
+        "gross_profit_inr": 403456.01,
+        "gross_margin_pct": 50.94,
+        "weighted_discount_pct": 10.46,
+        "atv_inr": 425.82,
+        "asp_inr": 95.66,
+        "profit_per_unit_inr": 48.73,
+        "mean_rating": 3.81,
+        "rating_count": 1851
+      },
+      {
+        "code": 2,
+        "name": "Outlet B",
+        "transactions": 1704,
+        "units_sold": 7717,
+        "gross_sales_inr": 852161.19,
+        "discount_amount_inr": 88201.08,
+        "net_revenue_inr": 763960.11,
+        "cogs_inr": 376091.51,
+        "gross_profit_inr": 387868.6,
+        "gross_margin_pct": 50.77,
+        "weighted_discount_pct": 10.35,
+        "atv_inr": 448.33,
+        "asp_inr": 99.0,
+        "profit_per_unit_inr": 50.26,
+        "mean_rating": 3.827,
+        "rating_count": 1697
+      },
+      {
+        "code": 3,
+        "name": "Outlet C",
+        "transactions": 1402,
+        "units_sold": 6395,
+        "gross_sales_inr": 670347.76,
+        "discount_amount_inr": 72383.28,
+        "net_revenue_inr": 597964.48,
+        "cogs_inr": 294792.86,
+        "gross_profit_inr": 303171.62,
+        "gross_margin_pct": 50.7,
+        "weighted_discount_pct": 10.8,
+        "atv_inr": 426.51,
+        "asp_inr": 93.51,
+        "profit_per_unit_inr": 47.41,
+        "mean_rating": 3.91,
+        "rating_count": 1395
+      }
+    ],
+    "products": [
+      {
+        "code": 1,
+        "name": "Orange Juice",
+        "transactions": 848,
+        "units_sold": 3816,
+        "gross_sales_inr": 344214.67,
+        "discount_amount_inr": 38153.05,
+        "net_revenue_inr": 306061.62,
+        "cogs_inr": 144621.75,
+        "gross_profit_inr": 161439.87,
+        "gross_margin_pct": 52.75,
+        "weighted_discount_pct": 11.08,
+        "atv_inr": 360.92,
+        "asp_inr": 80.2,
+        "profit_per_unit_inr": 42.31,
+        "mean_rating": 3.871,
+        "rating_count": 843
+      },
+      {
+        "code": 2,
+        "name": "Mango Juice",
+        "transactions": 766,
+        "units_sold": 3491,
+        "gross_sales_inr": 421844.35,
+        "discount_amount_inr": 43740.07,
+        "net_revenue_inr": 378104.28,
+        "cogs_inr": 185363.99,
+        "gross_profit_inr": 192740.29,
+        "gross_margin_pct": 50.98,
+        "weighted_discount_pct": 10.37,
+        "atv_inr": 493.61,
+        "asp_inr": 108.31,
+        "profit_per_unit_inr": 55.21,
+        "mean_rating": 3.836,
+        "rating_count": 763
+      },
+      {
+        "code": 3,
+        "name": "Apple Juice",
+        "transactions": 583,
+        "units_sold": 2701,
+        "gross_sales_inr": 298705.56,
+        "discount_amount_inr": 30867.88,
+        "net_revenue_inr": 267837.68,
+        "cogs_inr": 128410.82,
+        "gross_profit_inr": 139426.86,
+        "gross_margin_pct": 52.06,
+        "weighted_discount_pct": 10.33,
+        "atv_inr": 459.41,
+        "asp_inr": 99.16,
+        "profit_per_unit_inr": 51.62,
+        "mean_rating": 3.797,
+        "rating_count": 581
+      },
+      {
+        "code": 4,
+        "name": "Watermelon Juice",
+        "transactions": 623,
+        "units_sold": 2726,
+        "gross_sales_inr": 231585.83,
+        "discount_amount_inr": 23404.52,
+        "net_revenue_inr": 208181.3,
+        "cogs_inr": 92540.73,
+        "gross_profit_inr": 115640.58,
+        "gross_margin_pct": 55.55,
+        "weighted_discount_pct": 10.11,
+        "atv_inr": 334.16,
+        "asp_inr": 76.37,
+        "profit_per_unit_inr": 42.42,
+        "mean_rating": 3.857,
+        "rating_count": 621
+      },
+      {
+        "code": 5,
+        "name": "Banana Smoothie",
+        "transactions": 590,
+        "units_sold": 2628,
+        "gross_sales_inr": 396893.95,
+        "discount_amount_inr": 39861.76,
+        "net_revenue_inr": 357032.19,
+        "cogs_inr": 190179.5,
+        "gross_profit_inr": 166852.69,
+        "gross_margin_pct": 46.73,
+        "weighted_discount_pct": 10.04,
+        "atv_inr": 605.14,
+        "asp_inr": 135.86,
+        "profit_per_unit_inr": 63.49,
+        "mean_rating": 3.869,
+        "rating_count": 587
+      },
+      {
+        "code": 6,
+        "name": "Mixed Fruit Smoothie",
+        "transactions": 513,
+        "units_sold": 2355,
+        "gross_sales_inr": 426122.75,
+        "discount_amount_inr": 46433.6,
+        "net_revenue_inr": 379689.15,
+        "cogs_inr": 213748.0,
+        "gross_profit_inr": 165941.15,
+        "gross_margin_pct": 43.7,
+        "weighted_discount_pct": 10.9,
+        "atv_inr": 740.13,
+        "asp_inr": 161.23,
+        "profit_per_unit_inr": 70.46,
+        "mean_rating": 3.814,
+        "rating_count": 511
+      },
+      {
+        "code": 7,
+        "name": "Lemonade",
+        "transactions": 609,
+        "units_sold": 2746,
+        "gross_sales_inr": 152850.35,
+        "discount_amount_inr": 16304.64,
+        "net_revenue_inr": 136545.71,
+        "cogs_inr": 53295.47,
+        "gross_profit_inr": 83250.24,
+        "gross_margin_pct": 60.97,
+        "weighted_discount_pct": 10.67,
+        "atv_inr": 224.21,
+        "asp_inr": 49.73,
+        "profit_per_unit_inr": 30.32,
+        "mean_rating": 3.865,
+        "rating_count": 608
+      },
+      {
+        "code": 8,
+        "name": "Iced Tea",
+        "transactions": 434,
+        "units_sold": 1929,
+        "gross_sales_inr": 134879.72,
+        "discount_amount_inr": 14378.45,
+        "net_revenue_inr": 120501.27,
+        "cogs_inr": 51296.71,
+        "gross_profit_inr": 69204.56,
+        "gross_margin_pct": 57.43,
+        "weighted_discount_pct": 10.66,
+        "atv_inr": 277.65,
+        "asp_inr": 62.47,
+        "profit_per_unit_inr": 35.88,
+        "mean_rating": 3.825,
+        "rating_count": 429
+      }
+    ],
+    "categories": [
+      {
+        "code": 1,
+        "name": "Juice",
+        "transactions": 2820,
+        "units_sold": 12734,
+        "gross_sales_inr": 1296350.41,
+        "discount_amount_inr": 136165.52,
+        "net_revenue_inr": 1160184.89,
+        "cogs_inr": 550937.29,
+        "gross_profit_inr": 609247.6,
+        "gross_margin_pct": 52.51,
+        "weighted_discount_pct": 10.5,
+        "atv_inr": 411.41,
+        "asp_inr": 91.11,
+        "profit_per_unit_inr": 47.84,
+        "mean_rating": 3.843,
+        "rating_count": 2808
+      },
+      {
+        "code": 2,
+        "name": "Smoothie",
+        "transactions": 1103,
+        "units_sold": 4983,
+        "gross_sales_inr": 823016.7,
+        "discount_amount_inr": 86295.36,
+        "net_revenue_inr": 736721.34,
+        "cogs_inr": 403927.5,
+        "gross_profit_inr": 332793.84,
+        "gross_margin_pct": 45.17,
+        "weighted_discount_pct": 10.49,
+        "atv_inr": 667.93,
+        "asp_inr": 147.85,
+        "profit_per_unit_inr": 66.79,
+        "mean_rating": 3.843,
+        "rating_count": 1098
+      },
+      {
+        "code": 3,
+        "name": "Lemonade",
+        "transactions": 609,
+        "units_sold": 2746,
+        "gross_sales_inr": 152850.35,
+        "discount_amount_inr": 16304.64,
+        "net_revenue_inr": 136545.71,
+        "cogs_inr": 53295.47,
+        "gross_profit_inr": 83250.24,
+        "gross_margin_pct": 60.97,
+        "weighted_discount_pct": 10.67,
+        "atv_inr": 224.21,
+        "asp_inr": 49.73,
+        "profit_per_unit_inr": 30.32,
+        "mean_rating": 3.865,
+        "rating_count": 608
+      },
+      {
+        "code": 4,
+        "name": "Tea",
+        "transactions": 434,
+        "units_sold": 1929,
+        "gross_sales_inr": 134879.72,
+        "discount_amount_inr": 14378.45,
+        "net_revenue_inr": 120501.27,
+        "cogs_inr": 51296.71,
+        "gross_profit_inr": 69204.56,
+        "gross_margin_pct": 57.43,
+        "weighted_discount_pct": 10.66,
+        "atv_inr": 277.65,
+        "asp_inr": 62.47,
+        "profit_per_unit_inr": 35.88,
+        "mean_rating": 3.825,
+        "rating_count": 429
+      }
+    ],
+    "payments": [
+      {
+        "code": 1,
+        "name": "Cash",
+        "transactions": 855,
+        "units_sold": 3876,
+        "gross_sales_inr": 419204.94,
+        "discount_amount_inr": 45070.11,
+        "net_revenue_inr": 374134.83,
+        "cogs_inr": 184739.74,
+        "gross_profit_inr": 189395.09,
+        "gross_margin_pct": 50.62,
+        "weighted_discount_pct": 10.75,
+        "atv_inr": 437.58,
+        "asp_inr": 96.53,
+        "profit_per_unit_inr": 48.86,
+        "mean_rating": 3.859,
+        "rating_count": 850
+      },
+      {
+        "code": 2,
+        "name": "UPI",
+        "transactions": 2392,
+        "units_sold": 10822,
+        "gross_sales_inr": 1161214.02,
+        "discount_amount_inr": 122077.03,
+        "net_revenue_inr": 1039136.99,
+        "cogs_inr": 510561.43,
+        "gross_profit_inr": 528575.56,
+        "gross_margin_pct": 50.87,
+        "weighted_discount_pct": 10.51,
+        "atv_inr": 434.42,
+        "asp_inr": 96.02,
+        "profit_per_unit_inr": 48.84,
+        "mean_rating": 3.831,
+        "rating_count": 2383
+      },
+      {
+        "code": 3,
+        "name": "Card",
+        "transactions": 1250,
+        "units_sold": 5641,
+        "gross_sales_inr": 602748.88,
+        "discount_amount_inr": 62691.2,
+        "net_revenue_inr": 540057.68,
+        "cogs_inr": 265412.66,
+        "gross_profit_inr": 274645.02,
+        "gross_margin_pct": 50.85,
+        "weighted_discount_pct": 10.4,
+        "atv_inr": 432.05,
+        "asp_inr": 95.74,
+        "profit_per_unit_inr": 48.69,
+        "mean_rating": 3.842,
+        "rating_count": 1244
+      },
+      {
+        "code": 4,
+        "name": "Other digital payment",
+        "transactions": 469,
+        "units_sold": 2053,
+        "gross_sales_inr": 223929.34,
+        "discount_amount_inr": 23305.64,
+        "net_revenue_inr": 200623.7,
+        "cogs_inr": 98743.14,
+        "gross_profit_inr": 101880.56,
+        "gross_margin_pct": 50.78,
+        "weighted_discount_pct": 10.41,
+        "atv_inr": 427.77,
+        "asp_inr": 97.72,
+        "profit_per_unit_inr": 49.63,
+        "mean_rating": 3.891,
+        "rating_count": 466
+      }
+    ],
+    "rankings": {
+      "outlets_by_net_revenue": [
+        "Outlet A",
+        "Outlet B",
+        "Outlet C"
+      ],
+      "outlets_by_gross_profit": [
+        "Outlet A",
+        "Outlet B",
+        "Outlet C"
+      ],
+      "products_by_units_desc": [
+        "Orange Juice",
+        "Mango Juice",
+        "Lemonade",
+        "Watermelon Juice",
+        "Apple Juice",
+        "Banana Smoothie",
+        "Mixed Fruit Smoothie",
+        "Iced Tea"
+      ],
+      "products_by_net_revenue_desc": [
+        "Mixed Fruit Smoothie",
+        "Mango Juice",
+        "Banana Smoothie",
+        "Orange Juice",
+        "Apple Juice",
+        "Watermelon Juice",
+        "Lemonade",
+        "Iced Tea"
+      ],
+      "products_by_gross_profit_desc": [
+        "Mango Juice",
+        "Banana Smoothie",
+        "Mixed Fruit Smoothie",
+        "Orange Juice",
+        "Apple Juice",
+        "Watermelon Juice",
+        "Lemonade",
+        "Iced Tea"
+      ],
+      "top_volume_product": "Orange Juice",
+      "lowest_volume_product": "Iced Tea",
+      "top_profit_product": "Mango Juice",
+      "lowest_profit_product": "Iced Tea",
+      "bincount_outlet_tx": [
+        1860,
+        1704,
+        1402
+      ],
+      "bincount_product_units": [
+        3816,
+        3491,
+        2701,
+        2726,
+        2628,
+        2355,
+        2746,
+        1929
+      ]
+    },
+    "outlet_product_net_revenue_matrix": [
+      [
+        107181.77,
+        136797.9,
+        104731.37,
+        80748.09,
+        135172.66,
+        134618.77,
+        52989.41,
+        39788.64
+      ],
+      [
+        104107.03,
+        140555.87,
+        87509.01,
+        68538.18,
+        134037.99,
+        137866.94,
+        49691.3,
+        41653.78
+      ],
+      [
+        94772.82,
+        100750.51,
+        75597.3,
+        58895.03,
+        87821.53,
+        107203.44,
+        33865.0,
+        39058.85
+      ]
+    ],
+    "outlet_product_gross_profit_matrix": [
+      [
+        56522.79,
+        69902.04,
+        54629.78,
+        44663.91,
+        63001.85,
+        59445.96,
+        32492.59,
+        22797.09
+      ],
+      [
+        55223.66,
+        71669.64,
+        45467.97,
+        38431.71,
+        62569.51,
+        60428.72,
+        30079.45,
+        23997.93
+      ],
+      [
+        49693.42,
+        51168.61,
+        39329.11,
+        32544.95,
+        41281.32,
+        46066.47,
+        20678.2,
+        22409.54
+      ]
+    ]
+  },
+  "time_trends": {
+    "daily_summary_stats": {
+      "mean_daily_revenue_inr": 71798.44,
+      "std_daily_revenue_inr": 7807.06,
+      "min_day": 3,
+      "min_day_revenue_inr": 55241.78,
+      "max_day": 4,
+      "max_day_revenue_inr": 85045.66,
+      "largest_dod_drop_day": 2,
+      "largest_dod_drop_inr": -19402.82,
+      "largest_dod_jump_day": 4,
+      "largest_dod_jump_inr": 29803.87
+    },
+    "daily_series": [
+      {
+        "day_index": 1,
+        "relative_label": "2026-01-01",
+        "transactions": 181,
+        "units": 890,
+        "net_revenue_inr": 83667.6,
+        "gross_profit_inr": 42985.12,
+        "abs_change_inr": null,
+        "pct_change": null,
+        "ma3_inr": null,
+        "ma7_inr": null,
+        "cumulative_net_revenue_inr": 83667.6,
+        "z_score": 1.52
+      },
+      {
+        "day_index": 2,
+        "relative_label": "2026-01-02",
+        "transactions": 148,
+        "units": 664,
+        "net_revenue_inr": 64264.78,
+        "gross_profit_inr": 33140.91,
+        "abs_change_inr": -19402.82,
+        "pct_change": -23.19,
+        "ma3_inr": null,
+        "ma7_inr": null,
+        "cumulative_net_revenue_inr": 147932.38,
+        "z_score": -0.965
+      },
+      {
+        "day_index": 3,
+        "relative_label": "2026-01-03",
+        "transactions": 136,
+        "units": 593,
+        "net_revenue_inr": 55241.78,
+        "gross_profit_inr": 28929.84,
+        "abs_change_inr": -9023.0,
+        "pct_change": -14.04,
+        "ma3_inr": 67724.72,
+        "ma7_inr": null,
+        "cumulative_net_revenue_inr": 203174.17,
+        "z_score": -2.121
+      },
+      {
+        "day_index": 4,
+        "relative_label": "2026-01-04",
+        "transactions": 169,
+        "units": 823,
+        "net_revenue_inr": 85045.66,
+        "gross_profit_inr": 42137.79,
+        "abs_change_inr": 29803.87,
+        "pct_change": 53.95,
+        "ma3_inr": 68184.07,
+        "ma7_inr": null,
+        "cumulative_net_revenue_inr": 288219.82,
+        "z_score": 1.697
+      },
+      {
+        "day_index": 5,
+        "relative_label": "2026-01-05",
+        "transactions": 165,
+        "units": 715,
+        "net_revenue_inr": 71634.02,
+        "gross_profit_inr": 36968.58,
+        "abs_change_inr": -13411.64,
+        "pct_change": -15.77,
+        "ma3_inr": 70640.49,
+        "ma7_inr": null,
+        "cumulative_net_revenue_inr": 359853.84,
+        "z_score": -0.021
+      },
+      {
+        "day_index": 6,
+        "relative_label": "2026-01-06",
+        "transactions": 188,
+        "units": 885,
+        "net_revenue_inr": 84840.51,
+        "gross_profit_inr": 43501.02,
+        "abs_change_inr": 13206.49,
+        "pct_change": 18.44,
+        "ma3_inr": 80506.73,
+        "ma7_inr": null,
+        "cumulative_net_revenue_inr": 444694.35,
+        "z_score": 1.671
+      },
+      {
+        "day_index": 7,
+        "relative_label": "2026-01-07",
+        "transactions": 177,
+        "units": 827,
+        "net_revenue_inr": 82589.38,
+        "gross_profit_inr": 41746.71,
+        "abs_change_inr": -2251.14,
+        "pct_change": -2.65,
+        "ma3_inr": 79687.97,
+        "ma7_inr": 75326.25,
+        "cumulative_net_revenue_inr": 527283.73,
+        "z_score": 1.382
+      },
+      {
+        "day_index": 8,
+        "relative_label": "2026-01-08",
+        "transactions": 148,
+        "units": 640,
+        "net_revenue_inr": 67075.07,
+        "gross_profit_inr": 34139.1,
+        "abs_change_inr": -15514.31,
+        "pct_change": -18.78,
+        "ma3_inr": 78168.32,
+        "ma7_inr": 72955.89,
+        "cumulative_net_revenue_inr": 594358.8,
+        "z_score": -0.605
+      },
+      {
+        "day_index": 9,
+        "relative_label": "2026-01-09",
+        "transactions": 175,
+        "units": 790,
+        "net_revenue_inr": 77057.84,
+        "gross_profit_inr": 39039.86,
+        "abs_change_inr": 9982.77,
+        "pct_change": 14.88,
+        "ma3_inr": 75574.1,
+        "ma7_inr": 74783.47,
+        "cumulative_net_revenue_inr": 671416.64,
+        "z_score": 0.674
+      },
+      {
+        "day_index": 10,
+        "relative_label": "2026-01-10",
+        "transactions": 160,
+        "units": 727,
+        "net_revenue_inr": 70358.24,
+        "gross_profit_inr": 36003.84,
+        "abs_change_inr": -6699.6,
+        "pct_change": -8.69,
+        "ma3_inr": 71497.05,
+        "ma7_inr": 76942.96,
+        "cumulative_net_revenue_inr": 741774.89,
+        "z_score": -0.184
+      },
+      {
+        "day_index": 11,
+        "relative_label": "2026-01-11",
+        "transactions": 175,
+        "units": 786,
+        "net_revenue_inr": 81229.69,
+        "gross_profit_inr": 41516.53,
+        "abs_change_inr": 10871.44,
+        "pct_change": 15.45,
+        "ma3_inr": 76215.26,
+        "ma7_inr": 76397.82,
+        "cumulative_net_revenue_inr": 823004.57,
+        "z_score": 1.208
+      },
+      {
+        "day_index": 12,
+        "relative_label": "2026-01-12",
+        "transactions": 152,
+        "units": 688,
+        "net_revenue_inr": 63516.71,
+        "gross_profit_inr": 32644.6,
+        "abs_change_inr": -17712.97,
+        "pct_change": -21.81,
+        "ma3_inr": 71701.55,
+        "ma7_inr": 75238.21,
+        "cumulative_net_revenue_inr": 886521.29,
+        "z_score": -1.061
+      },
+      {
+        "day_index": 13,
+        "relative_label": "2026-01-13",
+        "transactions": 170,
+        "units": 750,
+        "net_revenue_inr": 74578.86,
+        "gross_profit_inr": 38260.11,
+        "abs_change_inr": 11062.14,
+        "pct_change": 17.42,
+        "ma3_inr": 73108.42,
+        "ma7_inr": 73772.26,
+        "cumulative_net_revenue_inr": 961100.15,
+        "z_score": 0.356
+      },
+      {
+        "day_index": 14,
+        "relative_label": "2026-01-14",
+        "transactions": 167,
+        "units": 742,
+        "net_revenue_inr": 69837.43,
+        "gross_profit_inr": 35406.47,
+        "abs_change_inr": -4741.42,
+        "pct_change": -6.36,
+        "ma3_inr": 69311.0,
+        "ma7_inr": 71950.55,
+        "cumulative_net_revenue_inr": 1030937.58,
+        "z_score": -0.251
+      },
+      {
+        "day_index": 15,
+        "relative_label": "2026-01-15",
+        "transactions": 166,
+        "units": 713,
+        "net_revenue_inr": 71543.89,
+        "gross_profit_inr": 35935.92,
+        "abs_change_inr": 1706.46,
+        "pct_change": 2.44,
+        "ma3_inr": 71986.73,
+        "ma7_inr": 72588.95,
+        "cumulative_net_revenue_inr": 1102481.47,
+        "z_score": -0.033
+      },
+      {
+        "day_index": 16,
+        "relative_label": "2026-01-16",
+        "transactions": 163,
+        "units": 778,
+        "net_revenue_inr": 74918.04,
+        "gross_profit_inr": 37673.06,
+        "abs_change_inr": 3374.15,
+        "pct_change": 4.72,
+        "ma3_inr": 72099.79,
+        "ma7_inr": 72283.27,
+        "cumulative_net_revenue_inr": 1177399.51,
+        "z_score": 0.4
+      },
+      {
+        "day_index": 17,
+        "relative_label": "2026-01-17",
+        "transactions": 177,
+        "units": 827,
+        "net_revenue_inr": 80978.55,
+        "gross_profit_inr": 40786.22,
+        "abs_change_inr": 6060.51,
+        "pct_change": 8.09,
+        "ma3_inr": 75813.49,
+        "ma7_inr": 73800.45,
+        "cumulative_net_revenue_inr": 1258378.06,
+        "z_score": 1.176
+      },
+      {
+        "day_index": 18,
+        "relative_label": "2026-01-18",
+        "transactions": 180,
+        "units": 829,
+        "net_revenue_inr": 75328.59,
+        "gross_profit_inr": 38331.54,
+        "abs_change_inr": -5649.96,
+        "pct_change": -6.98,
+        "ma3_inr": 77075.06,
+        "ma7_inr": 72957.44,
+        "cumulative_net_revenue_inr": 1333706.65,
+        "z_score": 0.452
+      },
+      {
+        "day_index": 19,
+        "relative_label": "2026-01-19",
+        "transactions": 143,
+        "units": 632,
+        "net_revenue_inr": 61069.8,
+        "gross_profit_inr": 30680.62,
+        "abs_change_inr": -14258.79,
+        "pct_change": -18.93,
+        "ma3_inr": 72458.98,
+        "ma7_inr": 72607.88,
+        "cumulative_net_revenue_inr": 1394776.45,
+        "z_score": -1.374
+      },
+      {
+        "day_index": 20,
+        "relative_label": "2026-01-20",
+        "transactions": 170,
+        "units": 794,
+        "net_revenue_inr": 72083.65,
+        "gross_profit_inr": 36633.55,
+        "abs_change_inr": 11013.85,
+        "pct_change": 18.03,
+        "ma3_inr": 69494.01,
+        "ma7_inr": 72251.42,
+        "cumulative_net_revenue_inr": 1466860.1,
+        "z_score": 0.037
+      },
+      {
+        "day_index": 21,
+        "relative_label": "2026-01-21",
+        "transactions": 168,
+        "units": 769,
+        "net_revenue_inr": 74326.11,
+        "gross_profit_inr": 37413.47,
+        "abs_change_inr": 2242.46,
+        "pct_change": 3.11,
+        "ma3_inr": 69159.86,
+        "ma7_inr": 72892.66,
+        "cumulative_net_revenue_inr": 1541186.21,
+        "z_score": 0.324
+      },
+      {
+        "day_index": 22,
+        "relative_label": "2026-01-22",
+        "transactions": 173,
+        "units": 790,
+        "net_revenue_inr": 69810.92,
+        "gross_profit_inr": 35759.48,
+        "abs_change_inr": -4515.19,
+        "pct_change": -6.07,
+        "ma3_inr": 72073.56,
+        "ma7_inr": 72645.1,
+        "cumulative_net_revenue_inr": 1610997.14,
+        "z_score": -0.255
+      },
+      {
+        "day_index": 23,
+        "relative_label": "2026-01-23",
+        "transactions": 162,
+        "units": 692,
+        "net_revenue_inr": 62130.56,
+        "gross_profit_inr": 31924.32,
+        "abs_change_inr": -7680.37,
+        "pct_change": -11.0,
+        "ma3_inr": 68755.86,
+        "ma7_inr": 70818.31,
+        "cumulative_net_revenue_inr": 1673127.69,
+        "z_score": -1.238
+      },
+      {
+        "day_index": 24,
+        "relative_label": "2026-01-24",
+        "transactions": 164,
+        "units": 727,
+        "net_revenue_inr": 70206.63,
+        "gross_profit_inr": 35357.66,
+        "abs_change_inr": 8076.08,
+        "pct_change": 13.0,
+        "ma3_inr": 67382.7,
+        "ma7_inr": 69279.47,
+        "cumulative_net_revenue_inr": 1743334.33,
+        "z_score": -0.204
+      },
+      {
+        "day_index": 25,
+        "relative_label": "2026-01-25",
+        "transactions": 171,
+        "units": 739,
+        "net_revenue_inr": 73356.76,
+        "gross_profit_inr": 36859.68,
+        "abs_change_inr": 3150.12,
+        "pct_change": 4.49,
+        "ma3_inr": 68564.65,
+        "ma7_inr": 68997.78,
+        "cumulative_net_revenue_inr": 1816691.08,
+        "z_score": 0.2
+      },
+      {
+        "day_index": 26,
+        "relative_label": "2026-01-26",
+        "transactions": 161,
+        "units": 707,
+        "net_revenue_inr": 66163.49,
+        "gross_profit_inr": 33362.72,
+        "abs_change_inr": -7193.27,
+        "pct_change": -9.81,
+        "ma3_inr": 69908.96,
+        "ma7_inr": 69725.45,
+        "cumulative_net_revenue_inr": 1882854.57,
+        "z_score": -0.722
+      },
+      {
+        "day_index": 27,
+        "relative_label": "2026-01-27",
+        "transactions": 158,
+        "units": 659,
+        "net_revenue_inr": 61069.89,
+        "gross_profit_inr": 30903.61,
+        "abs_change_inr": -5093.6,
+        "pct_change": -7.7,
+        "ma3_inr": 66863.38,
+        "ma7_inr": 68152.05,
+        "cumulative_net_revenue_inr": 1943924.47,
+        "z_score": -1.374
+      },
+      {
+        "day_index": 28,
+        "relative_label": "2026-01-28",
+        "transactions": 149,
+        "units": 657,
+        "net_revenue_inr": 62598.52,
+        "gross_profit_inr": 31881.73,
+        "abs_change_inr": 1528.63,
+        "pct_change": 2.5,
+        "ma3_inr": 63277.3,
+        "ma7_inr": 66476.68,
+        "cumulative_net_revenue_inr": 2006522.99,
+        "z_score": -1.178
+      },
+      {
+        "day_index": 29,
+        "relative_label": "2026-01-29",
+        "transactions": 165,
+        "units": 736,
+        "net_revenue_inr": 69064.39,
+        "gross_profit_inr": 34916.27,
+        "abs_change_inr": 6465.86,
+        "pct_change": 10.33,
+        "ma3_inr": 64244.27,
+        "ma7_inr": 66370.03,
+        "cumulative_net_revenue_inr": 2075587.38,
+        "z_score": -0.35
+      },
+      {
+        "day_index": 30,
+        "relative_label": "2026-01-30",
+        "transactions": 185,
+        "units": 823,
+        "net_revenue_inr": 78365.83,
+        "gross_profit_inr": 39655.89,
+        "abs_change_inr": 9301.44,
+        "pct_change": 13.47,
+        "ma3_inr": 70009.58,
+        "ma7_inr": 68689.36,
+        "cumulative_net_revenue_inr": 2153953.2,
+        "z_score": 0.841
+      }
+    ],
+    "unusual_days": [
+      {
+        "day_index": 1,
+        "relative_label": "2026-01-01",
+        "transactions": 181,
+        "units": 890,
+        "net_revenue_inr": 83667.6,
+        "gross_profit_inr": 42985.12,
+        "abs_change_inr": null,
+        "pct_change": null,
+        "ma3_inr": null,
+        "ma7_inr": null,
+        "cumulative_net_revenue_inr": 83667.6,
+        "z_score": 1.52,
+        "flags": [
+          "High daily revenue (Z >= +1.5)"
+        ]
+      },
+      {
+        "day_index": 2,
+        "relative_label": "2026-01-02",
+        "transactions": 148,
+        "units": 664,
+        "net_revenue_inr": 64264.78,
+        "gross_profit_inr": 33140.91,
+        "abs_change_inr": -19402.82,
+        "pct_change": -23.19,
+        "ma3_inr": null,
+        "ma7_inr": null,
+        "cumulative_net_revenue_inr": 147932.38,
+        "z_score": -0.965,
+        "flags": [
+          "Large DoD swing (-23.19%)"
+        ]
+      },
+      {
+        "day_index": 3,
+        "relative_label": "2026-01-03",
+        "transactions": 136,
+        "units": 593,
+        "net_revenue_inr": 55241.78,
+        "gross_profit_inr": 28929.84,
+        "abs_change_inr": -9023.0,
+        "pct_change": -14.04,
+        "ma3_inr": 67724.72,
+        "ma7_inr": null,
+        "cumulative_net_revenue_inr": 203174.17,
+        "z_score": -2.121,
+        "flags": [
+          "Low daily revenue (Z <= -1.5)"
+        ]
+      },
+      {
+        "day_index": 4,
+        "relative_label": "2026-01-04",
+        "transactions": 169,
+        "units": 823,
+        "net_revenue_inr": 85045.66,
+        "gross_profit_inr": 42137.79,
+        "abs_change_inr": 29803.87,
+        "pct_change": 53.95,
+        "ma3_inr": 68184.07,
+        "ma7_inr": null,
+        "cumulative_net_revenue_inr": 288219.82,
+        "z_score": 1.697,
+        "flags": [
+          "High daily revenue (Z >= +1.5)",
+          "Large DoD swing (+53.95%)"
+        ]
+      },
+      {
+        "day_index": 6,
+        "relative_label": "2026-01-06",
+        "transactions": 188,
+        "units": 885,
+        "net_revenue_inr": 84840.51,
+        "gross_profit_inr": 43501.02,
+        "abs_change_inr": 13206.49,
+        "pct_change": 18.44,
+        "ma3_inr": 80506.73,
+        "ma7_inr": null,
+        "cumulative_net_revenue_inr": 444694.35,
+        "z_score": 1.671,
+        "flags": [
+          "High daily revenue (Z >= +1.5)"
+        ]
+      },
+      {
+        "day_index": 12,
+        "relative_label": "2026-01-12",
+        "transactions": 152,
+        "units": 688,
+        "net_revenue_inr": 63516.71,
+        "gross_profit_inr": 32644.6,
+        "abs_change_inr": -17712.97,
+        "pct_change": -21.81,
+        "ma3_inr": 71701.55,
+        "ma7_inr": 75238.21,
+        "cumulative_net_revenue_inr": 886521.29,
+        "z_score": -1.061,
+        "flags": [
+          "Large DoD swing (-21.81%)"
+        ]
+      }
+    ]
+  },
+  "discount_investigation": {
+    "discount_bands": [
+      {
+        "band": "0% (No discount)",
+        "transactions": 858,
+        "units_sold": 3828,
+        "avg_units_per_tx": 4.462,
+        "gross_sales_inr": 404496.95,
+        "discount_amount_inr": 0.0,
+        "net_revenue_inr": 404496.95,
+        "gross_profit_inr": 227470.6,
+        "gross_margin_pct": 56.24,
+        "weighted_discount_pct": 0.0
+      },
+      {
+        "band": "(0%, 10%] Low",
+        "transactions": 2168,
+        "units_sold": 9848,
+        "avg_units_per_tx": 4.542,
+        "gross_sales_inr": 1068998.17,
+        "discount_amount_inr": 83777.98,
+        "net_revenue_inr": 985220.2,
+        "gross_profit_inr": 513638.44,
+        "gross_margin_pct": 52.13,
+        "weighted_discount_pct": 7.84
+      },
+      {
+        "band": "(10%, 20%] Medium",
+        "transactions": 1696,
+        "units_sold": 7588,
+        "avg_units_per_tx": 4.474,
+        "gross_sales_inr": 815473.26,
+        "discount_amount_inr": 139112.37,
+        "net_revenue_inr": 676360.89,
+        "gross_profit_inr": 317124.85,
+        "gross_margin_pct": 46.89,
+        "weighted_discount_pct": 17.06
+      },
+      {
+        "band": "(20%, 25%] Standard High",
+        "transactions": 239,
+        "units_sold": 1100,
+        "avg_units_per_tx": 4.603,
+        "gross_sales_inr": 115640.65,
+        "discount_amount_inr": 28910.16,
+        "net_revenue_inr": 86730.49,
+        "gross_profit_inr": 36166.68,
+        "gross_margin_pct": 41.7,
+        "weighted_discount_pct": 25.0
+      },
+      {
+        "band": ">25% Extreme (>25%)",
+        "transactions": 5,
+        "units_sold": 28,
+        "avg_units_per_tx": 5.6,
+        "gross_sales_inr": 2488.15,
+        "discount_amount_inr": 1343.47,
+        "net_revenue_inr": 1144.68,
+        "gross_profit_inr": 95.66,
+        "gross_margin_pct": 8.36,
+        "weighted_discount_pct": 53.99
+      }
+    ],
+    "correlations": {
+      "discount_vs_quantity_r": 0.0005,
+      "discount_vs_gross_margin_pct_r": -0.6199,
+      "discount_vs_net_revenue_r": -0.1285,
+      "unit_price_vs_quantity_r": 0.0142,
+      "discount_vs_rating_r": -0.0041,
+      "unit_price_vs_rating_r": -0.0089,
+      "cov_discount_vs_gross_margin_pct": -0.301
+    }
+  },
+  "anomaly_register": {
+    "total_flagged_rows_in_register": 70,
+    "statistical_net_revenue_iqr_outliers_count": 107,
+    "statistical_net_revenue_z3_outliers_count": 44,
+    "negative_gross_profit_valid_count": 2,
+    "entries": [
+      {
+        "row_index_0based": 3672,
+        "transaction_id": 103673,
+        "day_index": 11,
+        "outlet_id": 3,
+        "product_code": 5,
+        "reason_codes": [
+          "MISSING_RATING"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 1288.24,
+        "gross_profit_inr": 673.92,
+        "discount_amount_inr": 0.0,
+        "priority_score": 1288.24
+      },
+      {
+        "row_index_0based": 366,
+        "transaction_id": 100367,
+        "day_index": 22,
+        "outlet_id": 1,
+        "product_code": 6,
+        "reason_codes": [
+          "MISSING_RATING"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 1145.6,
+        "gross_profit_inr": 485.92,
+        "discount_amount_inr": 202.16,
+        "priority_score": 1145.6
+      },
+      {
+        "row_index_0based": 3949,
+        "transaction_id": 103950,
+        "day_index": 8,
+        "outlet_id": 1,
+        "product_code": 7,
+        "reason_codes": [
+          "HIGH_VALID_PRICE"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 1067.54,
+        "gross_profit_inr": 889.7,
+        "discount_amount_inr": 118.62,
+        "priority_score": 1067.54
+      },
+      {
+        "row_index_0based": 3911,
+        "transaction_id": 103912,
+        "day_index": 25,
+        "outlet_id": 2,
+        "product_code": 2,
+        "reason_codes": [
+          "ZERO_STOCK_BEFORE"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 817.88,
+        "gross_profit_inr": 432.18,
+        "discount_amount_inr": 43.05,
+        "priority_score": 817.88
+      },
+      {
+        "row_index_0based": 2030,
+        "transaction_id": 102031,
+        "day_index": 12,
+        "outlet_id": 2,
+        "product_code": 3,
+        "reason_codes": [
+          "ZERO_STOCK_BEFORE"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 684.32,
+        "gross_profit_inr": 320.95,
+        "discount_amount_inr": 171.08,
+        "priority_score": 684.32
+      },
+      {
+        "row_index_0based": 4507,
+        "transaction_id": 104508,
+        "day_index": 16,
+        "outlet_id": 2,
+        "product_code": 1,
+        "reason_codes": [
+          "MISSING_RATING"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 664.72,
+        "gross_profit_inr": 390.39,
+        "discount_amount_inr": 0.0,
+        "priority_score": 664.72
+      },
+      {
+        "row_index_0based": 3741,
+        "transaction_id": 103742,
+        "day_index": 26,
+        "outlet_id": 1,
+        "product_code": 2,
+        "reason_codes": [
+          "MISSING_RATING"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 607.41,
+        "gross_profit_inr": 286.53,
+        "discount_amount_inr": 107.19,
+        "priority_score": 607.41
+      },
+      {
+        "row_index_0based": 4509,
+        "transaction_id": 104510,
+        "day_index": 19,
+        "outlet_id": 1,
+        "product_code": 5,
+        "reason_codes": [
+          "MISSING_RATING"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 564.72,
+        "gross_profit_inr": 214.32,
+        "discount_amount_inr": 141.18,
+        "priority_score": 564.72
+      },
+      {
+        "row_index_0based": 657,
+        "transaction_id": 100658,
+        "day_index": 15,
+        "outlet_id": 1,
+        "product_code": 4,
+        "reason_codes": [
+          "ZERO_STOCK_BEFORE"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 559.81,
+        "gross_profit_inr": 282.61,
+        "discount_amount_inr": 139.95,
+        "priority_score": 559.81
+      },
+      {
+        "row_index_0based": 4460,
+        "transaction_id": 104461,
+        "day_index": 29,
+        "outlet_id": 2,
+        "product_code": 2,
+        "reason_codes": [
+          "MISSING_RATING"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 514.8,
+        "gross_profit_inr": 260.85,
+        "discount_amount_inr": 57.2,
+        "priority_score": 514.8
+      },
+      {
+        "row_index_0based": 4932,
+        "transaction_id": 104933,
+        "day_index": 6,
+        "outlet_id": 2,
+        "product_code": 1,
+        "reason_codes": [
+          "MISSING_RATING"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 499.04,
+        "gross_profit_inr": 280.27,
+        "discount_amount_inr": 26.26,
+        "priority_score": 499.04
+      },
+      {
+        "row_index_0based": 1757,
+        "transaction_id": 101758,
+        "day_index": 10,
+        "outlet_id": 1,
+        "product_code": 3,
+        "reason_codes": [
+          "ZERO_STOCK_BEFORE"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 498.14,
+        "gross_profit_inr": 252.54,
+        "discount_amount_inr": 87.91,
+        "priority_score": 498.14
+      },
+      {
+        "row_index_0based": 4726,
+        "transaction_id": 104727,
+        "day_index": 27,
+        "outlet_id": 3,
+        "product_code": 8,
+        "reason_codes": [
+          "MISSING_RATING"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 481.6,
+        "gross_profit_inr": 286.44,
+        "discount_amount_inr": 0.0,
+        "priority_score": 481.6
+      },
+      {
+        "row_index_0based": 4146,
+        "transaction_id": 104147,
+        "day_index": 22,
+        "outlet_id": 3,
+        "product_code": 8,
+        "reason_codes": [
+          "INVALID_RATING"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 462.98,
+        "gross_profit_inr": 235.78,
+        "discount_amount_inr": 115.74,
+        "priority_score": 462.98
+      },
+      {
+        "row_index_0based": 4217,
+        "transaction_id": 104218,
+        "day_index": 18,
+        "outlet_id": 1,
+        "product_code": 8,
+        "reason_codes": [
+          "INVALID_RATING"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 416.22,
+        "gross_profit_inr": 199.66,
+        "discount_amount_inr": 138.74,
+        "priority_score": 416.22
+      },
+      {
+        "row_index_0based": 2818,
+        "transaction_id": 102819,
+        "day_index": 3,
+        "outlet_id": 2,
+        "product_code": 2,
+        "reason_codes": [
+          "HIGH_VALID_DISCOUNT",
+          "NEGATIVE_GROSS_PROFIT"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 309.91,
+        "gross_profit_inr": -21.83,
+        "discount_amount_inr": 410.81,
+        "priority_score": 410.81
+      },
+      {
+        "row_index_0based": 288,
+        "transaction_id": 100289,
+        "day_index": 10,
+        "outlet_id": 3,
+        "product_code": 1,
+        "reason_codes": [
+          "HIGH_VALID_DISCOUNT"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 339.83,
+        "gross_profit_inr": 18.63,
+        "discount_amount_inr": 383.21,
+        "priority_score": 383.21
+      },
+      {
+        "row_index_0based": 3554,
+        "transaction_id": 103555,
+        "day_index": 18,
+        "outlet_id": 3,
+        "product_code": 3,
+        "reason_codes": [
+          "MISSING_RATING"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 381.82,
+        "gross_profit_inr": 195.74,
+        "discount_amount_inr": 42.42,
+        "priority_score": 381.82
+      },
+      {
+        "row_index_0based": 1043,
+        "transaction_id": 101044,
+        "day_index": 25,
+        "outlet_id": 3,
+        "product_code": 5,
+        "reason_codes": [
+          "MISSING_RATING"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 353.81,
+        "gross_profit_inr": 139.37,
+        "discount_amount_inr": 88.45,
+        "priority_score": 353.81
+      },
+      {
+        "row_index_0based": 1330,
+        "transaction_id": 101331,
+        "day_index": 16,
+        "outlet_id": 3,
+        "product_code": 7,
+        "reason_codes": [
+          "ZERO_STOCK_BEFORE"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 298.24,
+        "gross_profit_inr": 176.86,
+        "discount_amount_inr": 33.14,
+        "priority_score": 298.24
+      },
+      {
+        "row_index_0based": 2868,
+        "transaction_id": 102869,
+        "day_index": 10,
+        "outlet_id": 2,
+        "product_code": 7,
+        "reason_codes": [
+          "HIGH_VALID_DISCOUNT"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 206.77,
+        "gross_profit_inr": 35.33,
+        "discount_amount_inr": 297.55,
+        "priority_score": 297.55
+      },
+      {
+        "row_index_0based": 1759,
+        "transaction_id": 101760,
+        "day_index": 22,
+        "outlet_id": 1,
+        "product_code": 6,
+        "reason_codes": [
+          "MISSING_RATING"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 287.33,
+        "gross_profit_inr": 115.95,
+        "discount_amount_inr": 50.71,
+        "priority_score": 287.33
+      },
+      {
+        "row_index_0based": 4079,
+        "transaction_id": 104080,
+        "day_index": 23,
+        "outlet_id": 1,
+        "product_code": 1,
+        "reason_codes": [
+          "MISSING_RATING"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 277.73,
+        "gross_profit_inr": 131.81,
+        "discount_amount_inr": 69.43,
+        "priority_score": 277.73
+      },
+      {
+        "row_index_0based": 2955,
+        "transaction_id": 102956,
+        "day_index": 11,
+        "outlet_id": 1,
+        "product_code": 1,
+        "reason_codes": [
+          "MISSING_RATING"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 268.01,
+        "gross_profit_inr": 152.42,
+        "discount_amount_inr": 14.11,
+        "priority_score": 268.01
+      },
+      {
+        "row_index_0based": 466,
+        "transaction_id": 100467,
+        "day_index": 18,
+        "outlet_id": 1,
+        "product_code": 8,
+        "reason_codes": [
+          "MISSING_RATING"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 261.22,
+        "gross_profit_inr": 152.02,
+        "discount_amount_inr": 29.02,
+        "priority_score": 261.22
+      },
+      {
+        "row_index_0based": 2004,
+        "transaction_id": 102005,
+        "day_index": 5,
+        "outlet_id": 1,
+        "product_code": 7,
+        "reason_codes": [
+          "HIGH_VALID_PRICE"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 230.94,
+        "gross_profit_inr": 196.1,
+        "discount_amount_inr": 0.0,
+        "priority_score": 230.94
+      },
+      {
+        "row_index_0based": 1872,
+        "transaction_id": 101873,
+        "day_index": 18,
+        "outlet_id": 2,
+        "product_code": 8,
+        "reason_codes": [
+          "HIGH_VALID_DISCOUNT"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 212.9,
+        "gross_profit_inr": 77.65,
+        "discount_amount_inr": 147.95,
+        "priority_score": 212.9
+      },
+      {
+        "row_index_0based": 3597,
+        "transaction_id": 103598,
+        "day_index": 30,
+        "outlet_id": 2,
+        "product_code": 4,
+        "reason_codes": [
+          "MISSING_RATING"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 207.44,
+        "gross_profit_inr": 116.15,
+        "discount_amount_inr": 23.05,
+        "priority_score": 207.44
+      },
+      {
+        "row_index_0based": 3016,
+        "transaction_id": 103017,
+        "day_index": 2,
+        "outlet_id": 1,
+        "product_code": 2,
+        "reason_codes": [
+          "MISSING_RATING"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 192.82,
+        "gross_profit_inr": 84.82,
+        "discount_amount_inr": 48.2,
+        "priority_score": 192.82
+      },
+      {
+        "row_index_0based": 867,
+        "transaction_id": 100868,
+        "day_index": 18,
+        "outlet_id": 2,
+        "product_code": 8,
+        "reason_codes": [
+          "MISSING_RATING"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 175.95,
+        "gross_profit_inr": 96.81,
+        "discount_amount_inr": 31.05,
+        "priority_score": 175.95
+      },
+      {
+        "row_index_0based": 1467,
+        "transaction_id": 101468,
+        "day_index": 16,
+        "outlet_id": 3,
+        "product_code": 4,
+        "reason_codes": [
+          "HIGH_VALID_PRICE"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 166.23,
+        "gross_profit_inr": 133.57,
+        "discount_amount_inr": 41.56,
+        "priority_score": 166.23
+      },
+      {
+        "row_index_0based": 1686,
+        "transaction_id": 101687,
+        "day_index": 8,
+        "outlet_id": 1,
+        "product_code": 6,
+        "reason_codes": [
+          "HIGH_VALID_DISCOUNT",
+          "NEGATIVE_GROSS_PROFIT"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 75.27,
+        "gross_profit_inr": -14.12,
+        "discount_amount_inr": 103.95,
+        "priority_score": 103.95
+      },
+      {
+        "row_index_0based": 374,
+        "transaction_id": 100375,
+        "day_index": 20,
+        "outlet_id": 3,
+        "product_code": 3,
+        "reason_codes": [
+          "MISSING_RATING"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 84.31,
+        "gross_profit_inr": 41.79,
+        "discount_amount_inr": 14.88,
+        "priority_score": 84.31
+      },
+      {
+        "row_index_0based": 2042,
+        "transaction_id": 102043,
+        "day_index": 5,
+        "outlet_id": 2,
+        "product_code": 1,
+        "reason_codes": [
+          "MISSING_RATING"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 82.9,
+        "gross_profit_inr": 46.79,
+        "discount_amount_inr": 4.36,
+        "priority_score": 82.9
+      },
+      {
+        "row_index_0based": 3280,
+        "transaction_id": 103281,
+        "day_index": 22,
+        "outlet_id": 2,
+        "product_code": 4,
+        "reason_codes": [
+          "MISSING_RATING"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 79.1,
+        "gross_profit_inr": 44.83,
+        "discount_amount_inr": 4.16,
+        "priority_score": 79.1
+      },
+      {
+        "row_index_0based": 1550,
+        "transaction_id": 101551,
+        "day_index": 28,
+        "outlet_id": 3,
+        "product_code": 7,
+        "reason_codes": [
+          "INVALID_RATING"
+        ],
+        "disposition": "RETAINED_FLAGGED_FOR_REVIEW",
+        "financial_impact_calculable": true,
+        "net_revenue_inr": 43.13,
+        "gross_profit_inr": 23.59,
+        "discount_amount_inr": 10.78,
+        "priority_score": 43.13
+      },
+      {
+        "row_index_0based": 69,
+        "transaction_id": 100070,
+        "day_index": 25,
+        "outlet_id": 2,
+        "product_code": 2,
+        "reason_codes": [
+          "INVALID_QTY"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 82,
+        "transaction_id": 100083,
+        "day_index": 30,
+        "outlet_id": 1,
+        "product_code": 7,
+        "reason_codes": [
+          "INVALID_QTY"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 367,
+        "transaction_id": 100368,
+        "day_index": 28,
+        "outlet_id": 2,
+        "product_code": 3,
+        "reason_codes": [
+          "INVALID_DISCOUNT"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 949,
+        "transaction_id": 100950,
+        "day_index": 13,
+        "outlet_id": 1,
+        "product_code": 3,
+        "reason_codes": [
+          "CATEGORY_MISMATCH"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 1117,
+        "transaction_id": 101118,
+        "day_index": 26,
+        "outlet_id": 3,
+        "product_code": 1,
+        "reason_codes": [
+          "MISSING_PRICE"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 1303,
+        "transaction_id": 101304,
+        "day_index": 28,
+        "outlet_id": 3,
+        "product_code": 3,
+        "reason_codes": [
+          "NEG_COST"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 1403,
+        "transaction_id": 101404,
+        "day_index": 23,
+        "outlet_id": 3,
+        "product_code": 3,
+        "reason_codes": [
+          "NEG_OR_ZERO_PRICE"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 1421,
+        "transaction_id": 101422,
+        "day_index": 15,
+        "outlet_id": 9,
+        "product_code": 2,
+        "reason_codes": [
+          "UNKNOWN_OUTLET"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 1543,
+        "transaction_id": 101544,
+        "day_index": 21,
+        "outlet_id": 1,
+        "product_code": 1,
+        "reason_codes": [
+          "MISSING_PRICE"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 1570,
+        "transaction_id": 101571,
+        "day_index": 1,
+        "outlet_id": 3,
+        "product_code": 4,
+        "reason_codes": [
+          "DUPLICATE_TID"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 1797,
+        "transaction_id": 101798,
+        "day_index": 1,
+        "outlet_id": 1,
+        "product_code": 4,
+        "reason_codes": [
+          "INVALID_DISCOUNT"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 1837,
+        "transaction_id": 101838,
+        "day_index": 10,
+        "outlet_id": 3,
+        "product_code": 6,
+        "reason_codes": [
+          "INVALID_QTY"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 1839,
+        "transaction_id": 103849,
+        "day_index": 19,
+        "outlet_id": 1,
+        "product_code": 2,
+        "reason_codes": [
+          "DUPLICATE_TID"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 2131,
+        "transaction_id": 102132,
+        "day_index": 8,
+        "outlet_id": 1,
+        "product_code": 1,
+        "reason_codes": [
+          "CATEGORY_MISMATCH"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 2826,
+        "transaction_id": 104041,
+        "day_index": 9,
+        "outlet_id": 2,
+        "product_code": 4,
+        "reason_codes": [
+          "DUPLICATE_TID"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 2984,
+        "transaction_id": 102985,
+        "day_index": 29,
+        "outlet_id": 2,
+        "product_code": 3,
+        "reason_codes": [
+          "MISSING_PRICE"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 3291,
+        "transaction_id": 103292,
+        "day_index": 27,
+        "outlet_id": 3,
+        "product_code": 7,
+        "reason_codes": [
+          "MISSING_COST"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 3342,
+        "transaction_id": 103343,
+        "day_index": 23,
+        "outlet_id": 1,
+        "product_code": 2,
+        "reason_codes": [
+          "MISSING_COST"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 3408,
+        "transaction_id": 103409,
+        "day_index": 5,
+        "outlet_id": 3,
+        "product_code": 6,
+        "reason_codes": [
+          "NEG_COST"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 3515,
+        "transaction_id": 103516,
+        "day_index": 4,
+        "outlet_id": 2,
+        "product_code": 2,
+        "reason_codes": [
+          "MISSING_COST"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 3621,
+        "transaction_id": 103622,
+        "day_index": 27,
+        "outlet_id": 1,
+        "product_code": 6,
+        "reason_codes": [
+          "MISSING_PRICE"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 3779,
+        "transaction_id": 103780,
+        "day_index": 8,
+        "outlet_id": 3,
+        "product_code": 2,
+        "reason_codes": [
+          "CATEGORY_MISMATCH"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 3848,
+        "transaction_id": 103849,
+        "day_index": 13,
+        "outlet_id": 2,
+        "product_code": 5,
+        "reason_codes": [
+          "DUPLICATE_TID"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 3922,
+        "transaction_id": 103923,
+        "day_index": 15,
+        "outlet_id": 3,
+        "product_code": 1,
+        "reason_codes": [
+          "NEG_OR_ZERO_PRICE"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 4040,
+        "transaction_id": 104041,
+        "day_index": 15,
+        "outlet_id": 2,
+        "product_code": 1,
+        "reason_codes": [
+          "DUPLICATE_TID"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 4096,
+        "transaction_id": 104097,
+        "day_index": 18,
+        "outlet_id": 0,
+        "product_code": 3,
+        "reason_codes": [
+          "UNKNOWN_OUTLET"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 4132,
+        "transaction_id": 101571,
+        "day_index": 29,
+        "outlet_id": 1,
+        "product_code": 4,
+        "reason_codes": [
+          "DUPLICATE_TID"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 4226,
+        "transaction_id": 104227,
+        "day_index": 12,
+        "outlet_id": 2,
+        "product_code": 5,
+        "reason_codes": [
+          "CATEGORY_MISMATCH"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 4592,
+        "transaction_id": 104593,
+        "day_index": 27,
+        "outlet_id": 2,
+        "product_code": 4,
+        "reason_codes": [
+          "DUPLICATE_TID"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 4674,
+        "transaction_id": 104593,
+        "day_index": 28,
+        "outlet_id": 2,
+        "product_code": 3,
+        "reason_codes": [
+          "DUPLICATE_TID"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 4692,
+        "transaction_id": 104693,
+        "day_index": 27,
+        "outlet_id": 1,
+        "product_code": 2,
+        "reason_codes": [
+          "INVALID_QTY"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 4822,
+        "transaction_id": 104823,
+        "day_index": 6,
+        "outlet_id": 2,
+        "product_code": 2,
+        "reason_codes": [
+          "MISSING_COST"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 4837,
+        "transaction_id": 104838,
+        "day_index": 14,
+        "outlet_id": 1,
+        "product_code": 2,
+        "reason_codes": [
+          "DUPLICATE_TID"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      },
+      {
+        "row_index_0based": 4940,
+        "transaction_id": 104838,
+        "day_index": 10,
+        "outlet_id": 2,
+        "product_code": 1,
+        "reason_codes": [
+          "DUPLICATE_TID"
+        ],
+        "disposition": "EXCLUDED_FROM_FINANCIAL_SET",
+        "financial_impact_calculable": false,
+        "net_revenue_inr": null,
+        "gross_profit_inr": null,
+        "discount_amount_inr": null,
+        "priority_score": -1.0
+      }
+    ]
+  },
+  "scenario_analysis": {
+    "is_forecast": false,
+    "valid_record_count": 4966,
+    "baseline_cogs_inr": 1059456.97,
+    "scenarios": [
+      {
+        "scenario": "Baseline (Actual)",
+        "assumption": "Observed valid transactions (n=4966)",
+        "net_revenue_inr": 2153953.2,
+        "gross_profit_inr": 1094496.23,
+        "gross_margin_pct": 50.81,
+        "delta_net_revenue_inr": 0.0,
+        "delta_net_revenue_pct": 0.0,
+        "delta_gross_profit_inr": 0.0,
+        "delta_gross_profit_pct": 0.0
+      },
+      {
+        "scenario": "S1: Cap discount at 15% (static)",
+        "assumption": "Any discount > 15% clipped to 15%; qty & cost constant",
+        "net_revenue_inr": 2183278.9,
+        "gross_profit_inr": 1123821.93,
+        "gross_margin_pct": 51.47,
+        "delta_net_revenue_inr": 29325.69,
+        "delta_net_revenue_pct": 1.36,
+        "delta_gross_profit_inr": 29325.69,
+        "delta_gross_profit_pct": 2.68
+      },
+      {
+        "scenario": "S2: Cap discount at 25% (static)",
+        "assumption": "Extreme >25% discounts (5 rows) capped at 25%; qty & cost constant",
+        "net_revenue_inr": 2154674.63,
+        "gross_profit_inr": 1095217.66,
+        "gross_margin_pct": 50.83,
+        "delta_net_revenue_inr": 721.43,
+        "delta_net_revenue_pct": 0.03,
+        "delta_gross_profit_inr": 721.43,
+        "delta_gross_profit_pct": 0.07
+      },
+      {
+        "scenario": "S3: Flat 10% discount (static)",
+        "assumption": "All valid rows set to 10% discount; qty & cost constant",
+        "net_revenue_inr": 2166387.46,
+        "gross_profit_inr": 1106930.49,
+        "gross_margin_pct": 51.1,
+        "delta_net_revenue_inr": 12434.26,
+        "delta_net_revenue_pct": 0.58,
+        "delta_gross_profit_inr": 12434.26,
+        "delta_gross_profit_pct": 1.14
+      },
+      {
+        "scenario": "S4: Zero discount (static)",
+        "assumption": "All valid rows set to 0% discount; qty & cost constant",
+        "net_revenue_inr": 2407097.18,
+        "gross_profit_inr": 1347640.21,
+        "gross_margin_pct": 55.99,
+        "delta_net_revenue_inr": 253143.98,
+        "delta_net_revenue_pct": 11.75,
+        "delta_gross_profit_inr": 253143.98,
+        "delta_gross_profit_pct": 23.13
+      }
+    ],
+    "demand_response_sensitivity_for_15pct_cap": [
+      {
+        "scenario": "S1-DemandSensitivity (0% qty drop on >15% rows)",
+        "assumed_quantity_drop_on_affected_rows_pct": 0.0,
+        "affected_transactions": 945,
+        "net_revenue_inr": 2183278.9,
+        "gross_profit_inr": 1123821.93,
+        "gross_margin_pct": 51.47,
+        "delta_gross_profit_vs_baseline_inr": 29325.69
+      },
+      {
+        "scenario": "S1-DemandSensitivity (5% qty drop on >15% rows)",
+        "assumed_quantity_drop_on_affected_rows_pct": 5.0,
+        "affected_transactions": 945,
+        "net_revenue_inr": 2163985.75,
+        "gross_profit_inr": 1114481.16,
+        "gross_margin_pct": 51.5,
+        "delta_gross_profit_vs_baseline_inr": 19984.92
+      },
+      {
+        "scenario": "S1-DemandSensitivity (10% qty drop on >15% rows)",
+        "assumed_quantity_drop_on_affected_rows_pct": 10.0,
+        "affected_transactions": 945,
+        "net_revenue_inr": 2144692.6,
+        "gross_profit_inr": 1105140.39,
+        "gross_margin_pct": 51.53,
+        "delta_gross_profit_vs_baseline_inr": 10644.15
+      },
+      {
+        "scenario": "S1-DemandSensitivity (20% qty drop on >15% rows)",
+        "assumed_quantity_drop_on_affected_rows_pct": 20.0,
+        "affected_transactions": 945,
+        "net_revenue_inr": 2106106.3,
+        "gross_profit_inr": 1086458.85,
+        "gross_margin_pct": 51.59,
+        "delta_gross_profit_vs_baseline_inr": -8037.39
+      }
+    ],
+    "duplicate_id_retention_sensitivity": {
+      "valid_rows_excluding_collisions": 4966,
+      "net_revenue_excl_collisions_inr": 2153953.2,
+      "gross_profit_excl_collisions_inr": 1094496.23,
+      "valid_rows_including_collisions": 4976,
+      "net_revenue_incl_collisions_inr": 2157742.86,
+      "gross_profit_incl_collisions_inr": 1096430.52,
+      "delta_net_revenue_inr": 3789.66,
+      "delta_gross_profit_inr": 1934.29
+    }
+  },
+  "pipeline_and_checklist": {
+    "combined_shape": [
+      4966,
+      2
+    ],
+    "array_split_sizes": [
+      1242,
+      1242,
+      1241,
+      1241
+    ],
+    "reshape_transpose_shape": [
+      3,
+      2
+    ],
+    "matmul_total_net_revenue_inr": 2153953.2,
+    "bootstrap_atv_95ci_inr": [
+      425.73,
+      441.01
+    ],
+    "cumprod_demo": [
+      1.02,
+      0.9996,
+      1.0296,
+      1.0399
+    ],
+    "bug_fix_nan_propagation_caught": true,
+    "safe_nanmean_positive_price_inr": 107.24,
+    "total_gross_sales_check": 2407097.18
+  },
+  "hand_verification_samples": [
+    {
+      "row_index_0based": 0,
+      "transaction_id": 100001,
+      "quantity": 5,
+      "unit_price": 88.97,
+      "unit_cost": 36.73,
+      "discount_rate": 0.1,
+      "hand_gross_sales": 444.85,
+      "numpy_gross_sales": 444.85,
+      "hand_net_revenue": 400.365,
+      "numpy_net_revenue": 400.365,
+      "hand_gross_profit": 216.715,
+      "numpy_gross_profit": 216.715,
+      "hand_gross_margin_pct": 54.1294,
+      "numpy_gross_margin_pct": 54.1294
+    },
+    {
+      "row_index_0based": 1,
+      "transaction_id": 100002,
+      "quantity": 7,
+      "unit_price": 75.36,
+      "unit_cost": 30.55,
+      "discount_rate": 0.0,
+      "hand_gross_sales": 527.52,
+      "numpy_gross_sales": 527.52,
+      "hand_net_revenue": 527.52,
+      "numpy_net_revenue": 527.52,
+      "hand_gross_profit": 313.67,
+      "numpy_gross_profit": 313.67,
+      "hand_gross_margin_pct": 59.4613,
+      "numpy_gross_margin_pct": 59.4613
+    },
+    {
+      "row_index_0based": 2,
+      "transaction_id": 100003,
+      "quantity": 1,
+      "unit_price": 147.4,
+      "unit_cost": 70.42,
+      "discount_rate": 0.1,
+      "hand_gross_sales": 147.4,
+      "numpy_gross_sales": 147.4,
+      "hand_net_revenue": 132.66,
+      "numpy_net_revenue": 132.66,
+      "hand_gross_profit": 62.24,
+      "numpy_gross_profit": 62.24,
+      "hand_gross_margin_pct": 46.9169,
+      "numpy_gross_margin_pct": 46.9169
+    },
+    {
+      "row_index_0based": 6,
+      "transaction_id": 100007,
+      "quantity": 8,
+      "unit_price": 74.89,
+      "unit_cost": 27.54,
+      "discount_rate": 0.25,
+      "hand_gross_sales": 599.12,
+      "numpy_gross_sales": 599.12,
+      "hand_net_revenue": 449.34,
+      "numpy_net_revenue": 449.34,
+      "hand_gross_profit": 229.02,
+      "numpy_gross_profit": 229.02,
+      "hand_gross_margin_pct": 50.9681,
+      "numpy_gross_margin_pct": 50.9681
+    },
+    {
+      "row_index_0based": 288,
+      "transaction_id": 100289,
+      "quantity": 8,
+      "unit_price": 90.38,
+      "unit_cost": 40.15,
+      "discount_rate": 0.53,
+      "hand_gross_sales": 723.04,
+      "numpy_gross_sales": 723.04,
+      "hand_net_revenue": 339.8288,
+      "numpy_net_revenue": 339.8288,
+      "hand_gross_profit": 18.6288,
+      "numpy_gross_profit": 18.6288,
+      "hand_gross_margin_pct": 5.4818,
+      "numpy_gross_margin_pct": 5.4818
+    }
+  ]
+}
